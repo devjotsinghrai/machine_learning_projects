@@ -1,46 +1,31 @@
 # Machine Learning Projects
 
-A collection of practical machine learning projects covering data preprocessing, exploratory analysis, model training, evaluation, and prediction.
+A collection of hands-on machine learning projects using Python and scikit-learn, covering classification, preprocessing, dimensionality reduction, and model evaluation.
 
 ## Projects
 
-Project notebooks will be added here after review, with a clear explanation of the problem, dataset, preprocessing steps, models, evaluation metrics, and limitations.
+| Notebook | Focus |
+|---|---|
+| [Census Income Classification](notebooks/census-income-classification.ipynb) | Data cleaning and Logistic Regression, Decision Tree, and Random Forest |
+| [Heart Disease Prediction](notebooks/heart-disease-prediction.ipynb) | Cleveland dataset exploration and classifier comparison |
+| [Smoking Behaviour Classification](notebooks/smoking-behaviour-classification.ipynb) | EDA, LDA dimensionality reduction, and classification |
+| [Credit Card Fraud Detection](notebooks/credit-card-fraud-detection.ipynb) | Fraud detection and tree-based model comparison |
+| [Customer Churn Prediction](notebooks/customer-churn-prediction.ipynb) | Customer churn exploration, preprocessing, and classification experiments |
+| [Handwritten Digit Classification](notebooks/handwritten-digit-classification.ipynb) | Digit images, PCA/LDA, and classification |
 
-Planned areas include:
-- Classification and prediction
-- Feature engineering and preprocessing
-- Model training and evaluation
-- Imbalanced classification
-- Model comparison and interpretation
+## Tools
 
-## Tools & Technologies
+Python · Pandas · NumPy · Scikit-learn · Matplotlib · Seaborn · Jupyter / Google Colab
 
-- Python
-- Pandas and NumPy
-- Scikit-learn
-- Matplotlib / Seaborn
-- Jupyter Notebook / Google Colab
+## Running the notebooks
 
-## Repository Structure
+Open a notebook in GitHub and use **Open in Colab**, or download it and run it in Jupyter. Each notebook begins with its expected dataset and setup notes. Dataset files are not bundled here unless the notebook uses a built-in scikit-learn dataset.
 
-```
-machine_learning_projects/
-├── README.md
-└── notebooks/
-    └── project_notebooks.ipynb
-```
+## Review notes before presenting
 
-## How to Run
+- **Credit Card Fraud:** the current notebook compares models mainly with accuracy, which can be misleading for highly imbalanced data. Improve it with a stratified split and precision, recall, F1, and PR-AUC; also ensure the scaled amount feature is actually used.
+- **Customer Churn:** the notebook includes an exploratory Linear Regression attempt even though churn is a categorical target. The later classification section is the appropriate direction; remove or clearly label the regression experiment before presenting it as a finished model.
+- **Census Income:** review categorical encoding, feature scaling, and stratified evaluation before treating the model scores as final.
+- **Heart Disease and Smoking Behaviour:** rerun the notebooks from a clean runtime and report class-wise metrics, not accuracy alone.
 
-1. Open a notebook in GitHub.
-2. Select **Open in Colab** if available, or download it and open it in Jupyter Notebook.
-3. Install the libraries required by the notebook.
-4. Run the cells in order.
-
-## Project Quality
-
-Each notebook will be checked for reproducibility, appropriate evaluation metrics, and clear explanations. Any methodological issues discovered during review will be noted rather than presented as valid results.
-
-## Note
-
-Project-specific summaries and findings will be added after the notebooks have been reviewed. Dataset files may be linked externally when appropriate.
+These are learning/portfolio projects, not production-ready models. Rerun each notebook and verify its metrics before quoting results in a resume or interview. Repository copies retain the original code cells but clear saved outputs and embedded screenshots to keep files lightweight.
