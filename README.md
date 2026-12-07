@@ -9,8 +9,8 @@ A collection of hands-on machine learning projects using Python and scikit-learn
 | [Census Income Classification](notebooks/census-income-classification.ipynb) | Data cleaning and Logistic Regression, Decision Tree, and Random Forest | [UCI Adult dataset](https://archive.ics.uci.edu/dataset/2/adult); fetched automatically in the notebook |
 | [Heart Disease Prediction](notebooks/heart-disease-prediction.ipynb) | Cleveland dataset exploration and classifier comparison | [UCI Heart Disease dataset](https://archive.ics.uci.edu/dataset/45/heart+disease); fetched automatically in the notebook |
 | [Smoking Behaviour Classification](notebooks/smoking-behaviour-classification.ipynb) | EDA, LDA dimensionality reduction, and classification | `datasets/smoking.csv` |
-| [Credit Card Fraud Detection](notebooks/credit-card-fraud-detection.ipynb) | Fraud detection and tree-based model comparison | `creditcard.csv` must be obtained from its original source; file is too large for standard GitHub upload |
-| [Customer Churn Prediction](notebooks/customer-churn-prediction.ipynb) | Customer churn exploration, preprocessing, and classification experiments | `datasets/customer_churn.csv` |
+| [Credit Card Fraud Detection](notebooks/credit-card-fraud-detection.ipynb) | Fraud detection and tree-based model comparison | [Kaggle credit card fraud dataset](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud); downloaded automatically with KaggleHub |
+| [Customer Churn Prediction](notebooks/customer-churn-prediction.ipynb) | Customer churn exploration, preprocessing, and classification experiments | `datasets/customer_churn.csv`; loaded directly from this GitHub repository |
 | [Handwritten Digit Classification](notebooks/handwritten-digit-classification.ipynb) | Digit images, PCA/LDA, and classification | Built-in scikit-learn digits dataset |
 
 ## Repository structure
@@ -31,7 +31,7 @@ Python · Pandas · NumPy · Scikit-learn · Matplotlib · Seaborn · Jupyter / 
 
 ## Running the notebooks
 
-Open a notebook in GitHub and use **Open in Colab**, or download it and run it in Jupyter. The Census Income and Heart Disease notebooks fetch their datasets directly from UCI using `ucimlrepo`; they do not require manual dataset uploads. Other notebooks use the local files listed above or the built-in scikit-learn dataset.
+Open a notebook in GitHub and use **Open in Colab**, or download it and run it in Jupyter. The Census Income and Heart Disease notebooks fetch their datasets directly from UCI using `ucimlrepo`; they do not require manual dataset uploads. Customer Churn loads its CSV directly from this GitHub repository. Smoking Behaviour reads `datasets/smoking.csv`. Credit Card Fraud downloads its public Kaggle dataset with KaggleHub. Handwritten Digit Classification uses the built-in scikit-learn dataset.
 
 For local CSV datasets, keep the `datasets/` folder alongside `notebooks/` and update the notebook loading path if running from a different working directory.
 
